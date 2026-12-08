@@ -274,5 +274,11 @@ basic html and leetcode contest
 ## day 2
 html complete and portfolio and 1 leetcode problem
 
+## day 3
+css and codechef contest
+
+## day 4
+css 
+
 
 
