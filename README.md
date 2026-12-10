@@ -283,5 +283,8 @@ css
 ## day 5
 css and codechef contest
 
+## day 6
+leetcode
+
 
 
